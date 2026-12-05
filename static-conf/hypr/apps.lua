@@ -2,4 +2,5 @@
 terminal    = "kitty"
 fileManager = "yazi"
 menu        = "rofi -show drun"
-ide         = "code"
+ide         = "zed"
+browser     = "chromium"

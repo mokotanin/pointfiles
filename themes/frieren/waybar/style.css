@@ -1,278 +1,328 @@
-/* colors */
+@import url("colors.css");
 
-/* Gruvbox Dark */
-/*
-@define-color lightbg   #fbf1c7;
-@define-color bg        #282828;
-@define-color fglight   #282828;
-@define-color bg1       #3c3836;
-@define-color bg2       #504945;
-@define-color bg3       #665c54;
-@define-color bg4       #7c6f64;
-@define-color fg        #ebdbb2;
-@define-color red       #cc241d;
-@define-color green     #98971a;
-@define-color yellow    #d79921;
-@define-color blue      #458588;
-@define-color purple    #b16286;
-@define-color aqua      #689d6a;
-@define-color gray      #a89984;
-@define-color brgray    #928374;
-@define-color brred     #fb4934;
-@define-color brgreen   #b8bb26;
-@define-color bryellow  #fabd2f;
-@define-color brblue    #83a598;
-@define-color brpurple  #d3869b;
-@define-color braqua    #8ec07c;
-@define-color orange    #d65d0e;
-@define-color brorange  #fe8019;
-@define-color tooltipbg rgba(40, 40, 40, 0.8);
-*/
-
-/* Gruvbox Light */
-@define-color bg #D9BABA;
-@define-color fglight #A6686E;
-@define-color bg1 #ebdbb2;
-@define-color bg2 #d5c4a1;
-@define-color bg3 #8C4A4A;
-@define-color bg4 #a89984;
-@define-color fg #8C4A4A;
-@define-color red #e78284;
-@define-color green #a6d189;
-@define-color yellow #e5c890;
-@define-color blue #8caaee;
-@define-color purple #ca9ee6;
-@define-color aqua #81c8be;
-@define-color gray #babbf1;
-@define-color brgray #928374;
-@define-color brred #9d0006;
-@define-color brgreen #79740e;
-@define-color bryellow #b57614;
-@define-color brblue #076678;
-@define-color brpurple #8f3f71;
-@define-color braqua #427b58;
-@define-color orange #ef9f76;
-@define-color brorange #af3a03;
-@define-color tooltipbg rgba(191, 147, 147, 0.8);
-
+/* --- Global Styles --- */
 * {
-    font-size: 14px;
-    border-radius: 5px;
+    font-family:
+        "SF Pro Text", "Inter", "Segoe UI, NotoSans Nerd Font", sans-serif;
+    font-size: 13px;
+    min-height: 0;
+    padding-right: 0px;
+    padding-left: 0px;
+    padding-bottom: 0px;
 }
 
-tooltip {
-    font-family: 'Maple Mono NF CN', monospace;
-    background-color: @bg;
-    border-radius: 5px;
-    border: 1px solid @bg3;
+/* --- Waybar Container --- */
+#waybar {
+    background: transparent;
+    color: @fg1;
+    margin: 0px;
+    font-weight: 500;
 }
 
-tooltip label {
-    color: @fg;
-    text-shadow: none;
-}
-
-window#waybar {
-    font-family: 'Maple Mono NF CN', monospace;
-    background-color: transparent;
-    border-bottom: 0px;
-    color: @fg;
-    transition-property: background-color;
-    transition-duration: .5s;
-}
-
-window#waybar.hidden {
-    opacity: 0.2;
-}
-
-window#waybar.empty #window {
-    background-color: transparent;
-    padding: 0;
-}
-
-/*
-window#waybar.empty {
-    background-color: transparent;
-}
-window#waybar.solo {
-    background-color: #FFFFFF;
-}
-*/
-
-.modules-right {
-    margin: 10px 10px 0 0;
-}
-
-.modules-center {
-    margin: 10px 0 0 0;
-}
-
-.modules-left {
-    margin: 10px 0 0 10px;
-}
-
-button {
-    /* Use box-shadow instead of border so the text isn't offset */
-    /* box-shadow: inset 0 -3px transparent; */
+/* --- Left Modules (Individual, Fully Rounded Blocks - With Horizontal Spacing & Simple Hover) --- */
+#workspaces,
+#custom-uptime,
+#cpu {
+    background-color: @bg1;
+    padding: 0.3rem 0.7rem;
+    margin: 5px 0px;
+    /* 5px top/bottom margin, 0px left/right (base for individual control) */
+    border-radius: 10px;
+    /* These modules are always rounded */
+    box-shadow: 0 1px 3px @sdw1;
+    min-width: 0;
     border: none;
+    /* Transition for background-color and color only */
+    transition:
+        background-color 0.2s ease-in-out,
+        color 0.2s ease-in-out;
 }
-
-/* https://github.com/Alexays/Waybar/wiki/FAQ#the-workspace-buttons-have-a-strange-hover-effect */
-/*
-button:hover {
-    background: inherit;
-    box-shadow: inset 0 -3px @fg;
-} */
 
 #workspaces {
-    background-color: @bg;
-    box-shadow: 0 0 0.3em 0 @fg;
+    padding: 2px;
+    margin-left: 7px;
+    /* Margin from the far left edge */
+    margin-right: 5px;
+    /* Spacing after the workspaces module */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+#custom-uptime {
+    margin-right: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    font-weight: 500;
+
+    /* Spacing after the uptime module */
+}
+
+/* Simple Hover effects for individual left modules - BRIGHTER COLOR */
+#custom-uptime:hover,
+#cpu:hover {
+    background-color: @bg2;
+    /* Brighter highlight */
 }
 
 #workspaces button {
-    padding: 0 5px;
-    background-color: transparent;
-    color: @fg;
-    border-radius: 0;
-    margin-right: 5px;
-}
-
-#workspaces button:first-child {
-    border-radius: 5px 0 0 5px;
-}
-
-#workspaces button:last-child {
-    border-radius: 0 5px 5px 0;
-}
-
-#workspaces button:first-child:last-child {
-    border-radius: 5px;
+    color: @fg2;
+    border-radius: 10px;
+    /* Workspaces buttons are always rounded */
+    padding: 0.3rem 0.6rem;
+    background: transparent;
+    transition: all 0.2s ease-in-out;
+    border: none;
+    outline: none;
 }
 
 #workspaces button.active {
-    color: @fglight;
-    transition: all 0.2s ease-in-out;
-    /*box-shadow: inset 0 -3px #ffffff;*/
+    color: @blue;
+    background-color: @bg3;
+    box-shadow: inset 0 0 0 1px rgba(153, 209, 219, 0.2);
 }
 
-
-
-#idle_inhibitor,
-#cava,
-#scratchpad,
-#mode,
-#clock,
-#battery,
-#backlight,
-#custom-weather,
-#custom-audio_idle_inhibitor,
-#wireplumber,
-#tray,
-#mpris,
-#load {
-    padding: 0 10px;
-    background-color: @bg;
-    color: @fg;
-    box-shadow: 0 0 0.3em 0 @fg;
-
+#workspaces button:hover {
+    background: @bg2;
+    /* Reference bright hover color */
+    color: @fg1;
 }
 
-#window {
-    padding: 0 10px;
-    background-color: @fg;
-    color: @bg1;
+/* --- Center Module (Individual, Fully Rounded Block - With Simple Hover) --- */
+#clock {
+    background-color: @bg1;
+    padding: 0.3rem 0.7rem;
+    margin: 5px 0px;
+    border-radius: 10px;
+    /* This module is always rounded */
+    box-shadow: 0 1px 3px @sdw2;
+    min-width: 0;
+    border: none;
+    transition:
+        background-color 0.2s ease-in-out,
+        color 0.2s ease-in-out;
 }
 
-#mode {
-    background-color: @aqua;
-    color: @fglight;
-    /* box-shadow: inset 0 -3px #ffffff; */
+/* Simple Hover effect for clock module - BRIGHTER COLOR */
+#clock:hover {
+    background-color: @bg2;
+    /* Brighter highlight */
 }
 
-/* If workspaces is the leftmost module, omit left margin */
-.modules-left>widget:first-child>#workspaces {
-    margin-left: 0;
+#custom-pomodoro {
+    background-color: @bg1;
+    /* Consistent dark background */
+    padding: 0.3rem 0.7rem;
+    /* Consistent padding with other modules (e.g., cpu, uptime) */
+    margin: 5px 0px;
+    /* 5px top/bottom margin, 0px left/right (base for individual control) */
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    /* Consistent rounded corners with other individual modules */
+    box-shadow: 0 1px 3px @sdw1;
+    /* Consistent shadow */
+    min-width: 50px;
+    outline: none;
+    /* Ensure no default outline */
+    /* Transition for background-color, color, outline, and box-shadow for smooth effect */
+    transition:
+        background-color 0.2s ease-in-out,
+        color 0.2s ease-in-out,
+        outline 0.2s ease-in-out,
+        box-shadow 0.2s ease-in-out;
+    color: @mauve;
+    /* A calm color, consistent with custom-uptime */
+    font-weight: 600;
+    /* Slightly bolder for the timer, consistent with clock */
 }
 
-/* If workspaces is the rightmost module, omit right margin */
-.modules-right>widget:last-child>#workspaces {
-    margin-right: 0;
-}
-
-#cava {
-    padding: 0 5px;
-}
-
-#battery.charging,
-#battery.plugged {
-    background-color: @green;
-    color: @fglight;
-}
-
-@keyframes blink {
-    to {
-        background-color: @bg;
-        color: @fg;
-    }
-}
-
-/* Using steps() instead of linear as a timing function to limit cpu usage */
-#battery.critical:not(.charging) {
-    background-color: @red;
-    color: @fg;
-    animation-name: blink;
-    animation-duration: 0.5s;
-    animation-timing-function: steps(12);
-    animation-iteration-count: infinite;
-    animation-direction: alternate;
-}
-
-#wireplumber.muted {
-    background-color: @blue;
-}
-
-#tray>.passive {
-    -gtk-icon-effect: dim;
-}
-
-#tray>.needs-attention {
-    -gtk-icon-effect: highlight;
-}
-
-#mpris.playing {
-    background-color: @yellow;
-    color: @fglight;
-}
-
-#tray menu {
-    font-family: 'Maple Mono NF CN', monospace;
-}
-
-#scratchpad.empty {
-    background: transparent;
-    padding: 0;
-}
-
-#pulseaudio {
-    padding: 0 10px;
-    background-color: @bg;
-    color: @fg;
-    box-shadow: 0 0 0.3em 0 @fg;
-
-}
-
-#network {
-    padding: 0 10px;
-    padding-left: 5px;
-    background-color: @bg;
-    color: @fg;
-    box-shadow: 0 0 0.3em 0 @fg;
-}
-
-#network button {
+/* Positioning and spacing for the custom-pomodoro module */
+#custom-pomodoro {
+    margin-left: 5px;
+    /* Spacing from the previous module (e.g., clock) */
     margin-right: 5px;
+    /* Spacing before the seamless right bar starts (e.g., bluetooth) */
+}
+
+/* Hover effect for the new pomodoro module (consistent with others + rectangular outline) */
+#custom-pomodoro:hover {
+    background-color: @bg2;
+    /* Brighter highlight, consistent with other individual modules */
+    color: @fg1;
+    /* Text color change on hover, consistent with other individual modules */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    /* Rectangular outline on hover */
+    outline-offset: -1px;
+}
+
+/* --- Highlighted state for Pomodoro module when running (work or break) --- */
+#custom-pomodoro.work,
+#custom-pomodoro.break {
+    color: @fg3;
+    /* Text color consistent with active workspaces button */
+    background-color: @bg2;
+    /* Background color consistent with active workspaces button */
+    /*box-shadow: inset 0 0 0 1px rgba(153, 209, 219, 0.2);*/
+    /* Inner shadow for outline effect */
+    outline: none;
+}
+
+/* --- Right Modules (Single, Seamless Bar ) --- */
+#bluetooth,
+#pulseaudio,
+#backlight,
+#network,
+#custom-lock,
+#battery {
+    background-color: @bg1;
+    padding: 0.3rem 0.7rem;
+    margin: 5px 0px;
+    border-radius: 0;
+    box-shadow: none;
+    min-width: 0;
+    border: none;
+    transition:
+        background-color 0.2s ease-in-out,
+        color 0.2s ease-in-out;
+}
+
+#bluetooth:hover,
+#pulseaudio:hover,
+#backlight:hover,
+#network:hover,
+#custom-lock:hover,
+#battery:hover {
+    background-color: @bg2;
+}
+
+#bluetooth {
+    margin-left: 0px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+#battery {
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    margin-right: 7px;
+}
+
+#custom-uptime,
+#custom-lock {
+    color: @orange;
+}
+
+#cpu,
+#pulseaudio,
+#backlight,
+#network {
+    color: @fg2;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-right: none;
+    border-left:none;
+}
+
+#clock {
+    color: @fg1;
+    font-weight: 500;
+    border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 #network.disconnected {
-  color: @red;
+    color: @red;
+}
+
+#bluetooth {
+    color: @blue;
+    font-size: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-right: none;
+}
+
+#bluetooth.on {
+    color: @fg3;
+}
+
+#bluetooth.connected {
+    color: @blue;
+}
+
+#battery {
+    color: @fg3;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-left:none;
+}
+
+#battery.charging {
+    color: @green;
+}
+
+#battery.warning:not(.charging) {
+    color: @red;
+}
+
+/* --- Tooltip Styles --- */
+tooltip {
+    background-color: @bg1;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+tooltip label {
+    color: @fg1;
+    text-shadow: none;
+}
+
+#custom-vpn {
+    background-color: @bg1;
+    padding: 0.3rem 0.4rem;
+    margin: 5px 0px;
+    border-radius: 0;
+    box-shadow: none;
+    min-width: 0;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-right: none;
+    border-left:none;
+    transition:
+        background-color 0.2s ease-in-out,
+        color 0.2s ease-in-out;
+    font-size: 12px;
+}
+
+#custom-vpn.connected {
+    color: @green;
+    background-color: @bg1;
+    padding: 0.3rem 0.4rem;
+    margin: 5px 0px;
+    border-radius: 0;
+    box-shadow: none;
+    min-width: 0;
+    transition:
+        background-color 0.2s ease-in-out,
+        color 0.2s ease-in-out;
+    font-size: 12px;
+}
+
+#custom-vpn.disconnected {
+    background-color: @bg1;
+    padding: 0.3rem 0.4rem;
+    margin: 5px 0px;
+    border-radius: 0;
+    box-shadow: none;
+    min-width: 0;
+    transition:
+        background-color 0.2s ease-in-out,
+        color 0.2s ease-in-out;
+    color: @red;
+    font-size: 12px;
+}
+
+#custom-vpn.connected:hover {
+    background-color: @bg1;
+}
+
+#custom-vpn.disconnected:hover {
+    background-color: @bg1;
+}
+
+#pulseaudio.muted {
+    color: @red
 }

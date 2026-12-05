@@ -51,12 +51,12 @@ inputbar {
 }
 
 prompt {
-    text-color: @red;
+    text-color: @fg1;
 }
 
 entry {
     placeholder:        "search";
-    placeholder-color:  @green;
+    placeholder-color:  @fg0;
 }
 
 message {
@@ -104,5 +104,5 @@ element-icon {
 }
 
 element-text {
-    text-color: @yellow;
+    text-color: @fg2;
 }
