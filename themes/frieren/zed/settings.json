@@ -1,0 +1,147 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "proxy": "192.168.228.254:3128",
+  "ssh_connections": [
+    {
+      "host": "win",
+      "args": [],
+      "projects": [
+        {
+          "paths": [
+            "C:\\Users\\titch\\Documents\\Anime-Girls-Holding-Programming-Books"
+          ]
+        }
+      ],
+      "nickname": "pc cave"
+    }
+  ],
+  "format_on_save": "on",
+  "window_title_format": "${projectName}${separator}${fileName}",
+  "colorize_brackets": false,
+  "languages": {
+    "Rust": {
+      "show_edit_predictions": false
+    },
+    "Python": {
+      "indent_guides": {
+        "coloring": "fixed",
+        "background_coloring": "disabled"
+      },
+      "show_completions_on_input": true,
+      "colorize_brackets": true,
+      "inlay_hints": {
+        "enabled": false
+      },
+      "enable_language_server": true,
+      "format_on_save": "on",
+      "show_edit_predictions": false
+    }
+  },
+  "cli_default_open_behavior": "existing_window",
+  "buffer_font_weight": 500.0,
+  "ui_font_family": ".ZedSans",
+  "buffer_line_height": "standard",
+  "calls": {
+    "mute_on_join": true
+  },
+  "proxy": "",
+  "tabs": {
+    "file_icons": true
+  },
+  "project_panel": {
+    "starts_open": false,
+    "dock": "right"
+  },
+  "outline_panel": {
+    "dock": "right"
+  },
+  "collaboration_panel": {
+    "dock": "right"
+  },
+  "agent": {
+    "default_profile": "write",
+    "default_model": {
+      "provider": "zed.dev",
+      "model": "gpt-6-luna",
+      "enable_thinking": true,
+      "effort": "medium"
+    },
+    "tool_permissions": {
+      "tools": {
+        "write_file": {
+          "default": "allow"
+        },
+        "terminal": {
+          "default": "allow",
+          "always_allow": [
+            {
+              "pattern": "^npm\\s+run(\\s|$)"
+            },
+            {
+              "pattern": "^npx\\s+eslint(\\s|$)"
+            }
+          ]
+        }
+      }
+    },
+    "dock": "left",
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "git_panel": {
+    "dock": "right"
+  },
+  "prettier": {
+    "allowed": true
+  },
+  "edit_predictions": {
+    "disabled_globs": [".py"],
+    "copilot": {
+      "enable_next_edit_suggestions": false
+    },
+    "provider": "copilot"
+  },
+  "terminal": {
+    "font_size": 14.0,
+    "show_count_badge": true,
+    "scroll_multiplier": 7.0,
+    "alternate_scroll": "off",
+    "font_family": "JetBrainsMono Nerd Font Mono",
+    "detect_venv": {
+      "on": {
+        "directories": ["venv", ".venv"],
+        "activate_script": "default"
+      }
+    }
+  },
+  "load_direnv": "disabled",
+  "base_keymap": "VSCode",
+  "minimap": {
+    "show": "never"
+  },
+  "use_system_window_tabs": false,
+  "buffer_font_family": "Maple Mono NF CN",
+  "linked_edits": true,
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "agent_servers": {
+    "github-copilot-cli": {
+      "type": "registry"
+    }
+  },
+  "icon_theme": "Colored Zed Icons Theme Dark",
+  "ui_font_size": 16,
+  "buffer_font_size": 15.0,
+  "theme": "Catppuccin Mocha",
+  "experimental.theme_overrides": {
+      "border.variant": "#363C46FF",
+  }
+}

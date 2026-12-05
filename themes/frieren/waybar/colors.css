@@ -1,0 +1,23 @@
+/* background */
+@define-color bg1 #1e1e2e;
+@define-color bg2 #181825;
+@define-color bg3 rgba(17, 17, 27, 0.10);
+
+/* foreground */
+@define-color fg1 #cdd6f4;
+@define-color fg2 #b4befe;
+@define-color fg3 #94e2d5;
+
+/* misc */
+@define-color sdw1 rgba(49, 50, 68, 0.1);
+@define-color sdw2 rgba(69, 71, 90, 0.2);
+
+/* specific to module */
+@define-color red #f38ba8;
+@define-color blue #89b4fa;
+@define-color green #a6e3a1;
+@define-color yellow #f9e2af;
+@define-color orange #fab387;
+
+/* pomodoro is not done because it's bugged */
+@define-color mauve #cba6f7;
