@@ -1,0 +1,29 @@
+{
+    "wallpaper": "/home/nino-nakano/sync/ticket.png",
+    "alpha": "100",
+
+    "special": {
+        "background": "#eff1f5",
+        "foreground": "#4c4f69",
+        "cursor": "#dc8a78"
+    },
+
+    "colors": {
+        "color0": "#bcc0cc",
+        "color1": "#d20f39",
+        "color2": "#40a02b",
+        "color3": "#df8e1d",
+        "color4": "#1e66f5",
+        "color5": "#8839ef",
+        "color6": "#179299",
+        "color7": "#eff1f5",
+        "color8": "#acb0be",
+        "color9": "#e64553",
+        "color10": "#40a02b",
+        "color11": "#fe640b",
+        "color12": "#7287fd",
+        "color13": "#ea76cb",
+        "color14": "#04a5e5",
+        "color15": "#ffffff"
+    }
+}

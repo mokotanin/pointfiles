@@ -1,0 +1,28 @@
+{
+    "wallpaper": "/home/nino-nakano/sync/wooupp.jpg",
+    "alpha": "100",
+
+    "special": {
+        "background": "#070A11",
+        "foreground": "#dae4f3",
+        "cursor": "#dae4f3"
+    },
+    "colors": {
+        "color0": "#070A11",
+        "color1": "#758CAA",
+        "color2": "#8C9AB3",
+        "color3": "#98B4DC",
+        "color4": "#B1C6DD",
+        "color5": "#9ACAF8",
+        "color6": "#ADD0F8",
+        "color7": "#dae4f3",
+        "color8": "#989faa",
+        "color9": "#758CAA",
+        "color10": "#8C9AB3",
+        "color11": "#98B4DC",
+        "color12": "#B1C6DD",
+        "color13": "#9ACAF8",
+        "color14": "#ADD0F8",
+        "color15": "#dae4f3"
+    }
+}

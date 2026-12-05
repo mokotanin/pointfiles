@@ -1,0 +1,28 @@
+{
+    "wallpaper": "/home/nino-nakano/sync/mpv-shot0069.jpg",
+    "alpha": "100",
+
+    "special": {
+        "background": "#2E2226",
+        "foreground": "#BF9393",
+        "cursor": "#D9BABA"
+    },
+    "colors": {
+        "color0": "#4f2526",
+        "color1": "#e78284",
+        "color2": "#a6d189",
+        "color3": "#e5c890",
+        "color4": "#8caaee",
+        "color5": "#ca9ee6",
+        "color6": "#81c8be",
+        "color7": "#babbf1",
+        "color8": "#928374",
+        "color9": "#9d0006",
+        "color10": "#79740e",
+        "color11": "#b57614",
+        "color12": "#076678",
+        "color13": "#8f3f71",
+        "color14": "#427b58",
+        "color15": "#A6686E"
+    }
+}
